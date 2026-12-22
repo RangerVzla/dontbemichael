@@ -45,6 +45,10 @@ test('What you need names a Windows PC', () => {
   assert.match(section('### What you need'), /Windows 11 PC/);
 });
 
+test('What you need names a Linux PC', () => {
+  assert.match(section('### What you need'), /Linux PC/);
+});
+
 test('Install has Windows steps, not just the .dmg', () => {
   const install = section('### Install');
   assert.match(install, /\.dmg/);
