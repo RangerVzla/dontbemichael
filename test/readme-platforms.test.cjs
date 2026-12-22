@@ -33,12 +33,13 @@ test('the platform badge names Windows', () => {
   assert.match(decodeURIComponent(badge[2]), /Windows/, 'the badge image itself, not just its alt text');
 });
 
-test('the hero download links name Windows beside Mac', () => {
+test('the hero download links name Windows and Linux beside Mac', () => {
   const end = readme.indexOf('</div>');
   assert.ok(end > 0, 'README has a hero block');
   const hero = readme.slice(0, end);
   assert.match(hero, /\[Download for Mac\]/);
   assert.match(hero, /\[Download for Windows[^\]]*\]\(https:\/\/github\.com\/agentvivekkumar\/dontbemichael\/releases\/latest\)/);
+  assert.match(hero, /\[Download for Linux[^\]]*\]\(https:\/\/github\.com\/agentvivekkumar\/dontbemichael\/releases\/latest\)/);
 });
 
 test('What you need names a Windows PC', () => {

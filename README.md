@@ -31,7 +31,7 @@ runs on your computer.
 
 <br>
 
-**[Download for Mac](https://github.com/agentvivekkumar/dontbemichael/releases/latest)** · **[Download for Windows](https://github.com/agentvivekkumar/dontbemichael/releases/latest)**
+**[Download for Mac](https://github.com/agentvivekkumar/dontbemichael/releases/latest)** · **[Download for Windows](https://github.com/agentvivekkumar/dontbemichael/releases/latest)** · **[Download for Linux](https://github.com/agentvivekkumar/dontbemichael/releases/latest)**
 
 </div>
 
